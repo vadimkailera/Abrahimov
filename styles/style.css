@@ -127,23 +127,6 @@ body {
     text-decoration: none;
 }
 
-.main_section-document {
-    display: flex;
-    justify-content: space-around;
-    margin-block-end: 20px;
-}
-
-.document__button {
-    background-color: #000080;
-    border-color:10px solid black;
-    color: white;
-    text-decoration: none;
-}
-
-.button__document-link {
-    text-decoration: none;
-}
-
 .footer {
     display: flex;
     flex-direction: column;
@@ -242,11 +225,7 @@ body {
         block-size: 100%;
         margin: 0;
     }
-
-    .document__button {
-        font-size: 30px;
-    }
-
+    
     .footer {
         display: grid;
         grid-template-columns: 1fr 1fr;
